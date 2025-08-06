@@ -1,2 +1,31 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+using System;
+
+class Person
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+
+    public Person(string name, int age)
+    {
+        Name = name;
+        Age = age;
+    }
+}
+class Program
+{
+    static void Main()
+    {
+        Person person1 = new Person("Alex", 20);
+        Person person2 = new Person("Singh", 30);
+
+        Console.WriteLine("Person 1 details: ");
+        Console.WriteLine("Name: " + person1.Name);
+        Console.WriteLine("Age: " + person1.Age);
+        Console.WriteLine();
+
+        Console.WriteLine("Person 2 details: ");
+        Console.WriteLine("Name: " + person2.Name);
+        Console.WriteLine("Age: " + person2.Age);
+
+    }
+}
